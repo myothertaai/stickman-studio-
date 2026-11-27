@@ -1,0 +1,19 @@
+{
+  "name": "Stickman Zombie Studio",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "bash setup.sh",
+  "postAttachCommand": "cat .devcontainer/welcome.txt",
+  "customizations": {
+    "codespaces": { "openFiles": ["START_HERE.md"] },
+    "vscode": {
+      "settings": {
+        "workbench.startupEditor": "none",
+        "terminal.integrated.fontSize": 15
+      }
+    }
+  }
+}

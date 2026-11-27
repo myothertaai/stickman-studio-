@@ -1,0 +1,268 @@
+{
+ "title": "Day 1",
+ "scenes": [
+  {
+   "narration": "Imagine you wake up on the fourteenth floor, and the whole city is screaming.",
+   "place": "apartment",
+   "time": "night",
+   "fire": true,
+   "camera": "push_in",
+   "text": "DAY 1",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "wake_up",
+     "x": 0.5,
+     "face": "shocked",
+     "facing": "right"
+    }
+   ],
+   "sfx": [
+    "phone_alert"
+   ]
+  },
+  {
+   "narration": "Your phone won't stop buzzing. Emergency alert. Shelter in place. Do not open your door for anyone.",
+   "place": "apartment",
+   "time": "night",
+   "fire": true,
+   "camera": "close_up",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "idle",
+     "x": 0.45,
+     "face": "scared",
+     "facing": "left"
+    }
+   ],
+   "sfx": [
+    "radio_static"
+   ]
+  },
+  {
+   "narration": "You look outside. Fourteen floors down, people are running. And some of them are chasing the others.",
+   "place": "street",
+   "time": "night",
+   "fire": true,
+   "weather": "smoke",
+   "camera": "tilt_up",
+   "cast": [
+    {
+     "who": "Lena",
+     "action": "run",
+     "x": 0.55,
+     "face": "scared",
+     "facing": "left"
+    }
+   ],
+   "zombies": {
+    "count": 4,
+    "action": "chase",
+    "side": "right",
+    "distance": "near"
+   }
+  },
+  {
+   "narration": "Rule number one. Do not go outside. Everyone who runs into the street becomes part of the crowd.",
+   "place": "street",
+   "time": "night",
+   "fire": true,
+   "weather": "smoke",
+   "camera": "wide",
+   "zombies": {
+    "count": 14,
+    "action": "shamble",
+    "side": "both",
+    "distance": "far"
+   },
+   "sfx": [
+    "siren"
+   ]
+  },
+  {
+   "narration": "Rule number two. Fill the bathtub now, while the water still runs. In a few days, it won't.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "pan_right",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "carry",
+     "x": 0.3,
+     "face": "determined",
+     "facing": "right"
+    }
+   ]
+  },
+  {
+   "narration": "Then you hear it. Three slow knocks on your door.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "push_in",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "idle",
+     "x": 0.55,
+     "face": "scared",
+     "facing": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 1.6
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.2
+    }
+   ],
+   "pause_after": 0.8
+  },
+  {
+   "narration": "A voice whispers your name. It's your neighbor, Lena, from across the hall.",
+   "place": "hallway",
+   "time": "night",
+   "camera": "handheld",
+   "cast": [
+    {
+     "who": "Lena",
+     "action": "knock",
+     "x": 0.3,
+     "face": "whisper",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "narration": "You open the door just a crack, and she slips inside. She's shaking.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "wide",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "idle",
+     "x": 0.55,
+     "face": "neutral",
+     "facing": "right"
+    },
+    {
+     "who": "Lena",
+     "action": "shiver",
+     "x": 0.72,
+     "face": "sad",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "narration": "Before you can lock it again, the hallway fills with groaning.",
+   "place": "hallway",
+   "time": "night",
+   "camera": "pull_out",
+   "zombies": {
+    "count": 5,
+    "action": "shamble",
+    "side": "right",
+    "distance": "near"
+   }
+  },
+  {
+   "narration": "Then the banging starts.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "shake",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "push",
+     "x": 0.7,
+     "face": "determined",
+     "facing": "right"
+    },
+    {
+     "who": "Lena",
+     "action": "hide",
+     "x": 0.35,
+     "face": "scared",
+     "facing": "right"
+    }
+   ],
+   "zombies": {
+    "count": 4,
+    "action": "bang"
+   },
+   "pause_after": 1.5
+  },
+  {
+   "narration": "You push the couch against the door. You turn off every light. And you wait.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "pan_left",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "crouch",
+     "x": 0.45,
+     "face": "scared",
+     "facing": "right"
+    },
+    {
+     "who": "Lena",
+     "action": "sit",
+     "x": 0.25,
+     "face": "sad",
+     "facing": "right"
+    }
+   ]
+  },
+  {
+   "narration": "Lena leans in and whispers. I didn't knock on your door.",
+   "place": "apartment",
+   "time": "night",
+   "camera": "extreme_close_up",
+   "focus": "Max",
+   "cast": [
+    {
+     "who": "Max",
+     "action": "idle",
+     "x": 0.5,
+     "face": "shocked",
+     "facing": "left"
+    },
+    {
+     "who": "Lena",
+     "action": "talk",
+     "x": 0.35,
+     "face": "whisper",
+     "facing": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stinger",
+     "at": 2.4
+    }
+   ],
+   "pause_after": 1.2
+  },
+  {
+   "narration": "So who did?",
+   "place": "black",
+   "time": "night",
+   "camera": "crash_zoom",
+   "text": "TO BE CONTINUED",
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 1.0
+    }
+   ],
+   "hold": 3.5
+  }
+ ],
+ "day": 1
+}

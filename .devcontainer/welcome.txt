@@ -1,0 +1,10 @@
+
+  🧟  STICKMAN ZOMBIE STUDIO
+  ────────────────────────────────────────────
+  1. Wait until you see "✅ Stickman Studio is ready!" (first time only)
+  2. Type:   opencode        and press Enter
+  3. Type:   /models         pick any model that says "Free"
+  4. Ask:    Make a 10-minute stickman zombie episode about ...
+  5. Your video appears in the  output  folder → right-click → Download
+  ────────────────────────────────────────────
+

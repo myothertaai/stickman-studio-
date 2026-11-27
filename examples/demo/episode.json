@@ -1,0 +1,27 @@
+{
+  "title": "Zombie Outbreak: The 14th Floor (Day 1)",
+  "target_minutes": 1,
+  "format": "16:9",
+  "voice": "am_michael",
+  "voice_speed": 1.0,
+  "captions": true,
+  "music": true,
+  "fps": 24,
+  "characters": {
+    "Max": {
+      "accessories": [
+        "yellow_hoodie",
+        "orange_backpack",
+        "flashlight"
+      ]
+    },
+    "Lena": {
+      "accessories": [
+        "purple_jacket",
+        "long_hair"
+      ],
+      "size": 0.95
+    }
+  },
+  "tag": "WHAT IF ZOMBIES TOOK YOUR *CITY*?"
+}
